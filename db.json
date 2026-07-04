@@ -1,0 +1,26 @@
+{
+  "admins": [
+    {
+      "_id": "d6zbn43os9dx5godvi52ss",
+      "name": "System Admin",
+      "email": "admin@attendance.com",
+      "password": "$2a$10$m9NyVlucxmAOtvnPJL1aTu5tDlNRgc0FkPJnXGVUjB/266nH0HghW",
+      "createdAt": "2026-07-03T09:30:51.184Z",
+      "updatedAt": "2026-07-03T09:30:51.184Z"
+    }
+  ],
+  "students": [
+    {
+      "_id": "nyiwrbl2j9lps79n1jv50i",
+      "name": "jay mishra",
+      "roll": "1JB23EE018",
+      "email": "Priyan@gmail.com",
+      "password": "$2a$10$7n8Rk1PqV8ZnAkgUo690XuptB0Rqouz.L.2zjbHW2i0.BNn86v5Pm",
+      "department": "Electronics & Communication",
+      "createdAt": "2026-07-04T04:41:27.085Z",
+      "updatedAt": "2026-07-04T04:41:27.089Z",
+      "faceImagePath": "uploads/students/nyiwrbl2j9lps79n1jv50i/profile.png"
+    }
+  ],
+  "attendances": []
+}
